@@ -8,7 +8,9 @@ The dataset contains 10 sample retail transactions from a fictional company, Urb
 
 ## 📸 Dashboard Preview
 
-![UrbanCart Dashboard](./UrbanCart_Dashboard.png)
+## 📸 Dashboard Preview
+
+![UrbanCart Dashboard](https://raw.githubusercontent.com/BHARATHCHANDU06/urbancart-excel-analysis-2026/main/UrbanCart_Dashboard.png)
 
 ## 🎯 Project Objectives
 
