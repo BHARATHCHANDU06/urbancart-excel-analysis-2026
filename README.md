@@ -8,8 +8,7 @@ The dataset contains 10 sample retail transactions from a fictional company, Urb
 
 ## 📸 Dashboard Preview
 
-![UrbanCart Dashboard](https://raw.githubusercontent.com/BHARATHCHANDU06/urbancart-excel-analysis-2026/main/UrbanCart_Dashboard.png)
-
+![UrbanCart Dashboard](./UrbanCart_Dashboard.png)
 ## 🎯 Project Objectives
 
 - Clean and organize retail sales data.
