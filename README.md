@@ -6,7 +6,7 @@ This project analyzes retail sales and customer behaviour using Microsoft Excel.
 The dataset contains 10 sample retail transactions from a fictional company, UrbanCart Retail Solutions, Hyderabad.
 ## 📸 Dashboard Preview
 
-![UrbanCart Dashboard]("C:\Users\rbhar\OneDrive\画像\Screenshots\UrbanCart_Dashboard.png")
+![UrbanCart Dashboard](./UrbanCart_Dashboard.png)
 
 ## 🎯 Project Objectives
 - Clean and organize retail sales data.
