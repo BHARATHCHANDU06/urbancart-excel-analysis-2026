@@ -1,22 +1,26 @@
 # 🛒 UrbanCart Retail Sales & Customer Behaviour Analysis
 
 ## 📌 Project Overview
+
 This project analyzes retail sales and customer behaviour using Microsoft Excel. It focuses on data cleaning, sales calculations, PivotTables, PivotCharts, dashboard creation, and business insights.
 
 The dataset contains 10 sample retail transactions from a fictional company, UrbanCart Retail Solutions, Hyderabad.
+
 ## 📸 Dashboard Preview
 
 ![UrbanCart Dashboard](./UrbanCart_Dashboard.png)
 
 ## 🎯 Project Objectives
+
 - Clean and organize retail sales data.
 - Analyze product and category-wise sales.
 - Understand customer purchasing behaviour.
 - Evaluate payment methods and order statuses.
-- Create an interactive sales dashboard.
+- Create an Excel dashboard.
 - Identify business insights and recommendations.
 
 ## 🛠️ Tools Used
+
 - Microsoft Excel
 - Excel Formulas
 - PivotTables
@@ -25,6 +29,7 @@ The dataset contains 10 sample retail transactions from a fictional company, Urb
 - Excel Dashboard
 
 ## 📊 Excel Features Implemented
+
 - Data Cleaning
 - Sorting and Filtering
 - Excel Tables
@@ -37,6 +42,7 @@ The dataset contains 10 sample retail transactions from a fictional company, Urb
 - Business Insights
 
 ## 📈 Key Results
+
 - Total Orders: 10
 - Total Net Sales: ₹8,987.50
 - Delivered Orders: 8
@@ -45,9 +51,11 @@ The dataset contains 10 sample retail transactions from a fictional company, Urb
 - Best-Selling Category: Electronics
 
 ## 📁 Project Workbook
-`UrbanCart_Retail_Analysis.xlsx`
+
+**File:** `UrbanCart_Retail_Analysis.xlsx`
 
 The workbook contains:
+
 1. Raw Data
 2. Cleaned Data
 3. Formula Analysis
@@ -56,6 +64,7 @@ The workbook contains:
 6. Business Insights
 
 ## 💡 Business Insights
+
 - Electronics generated the highest category sales.
 - UPI was the most-used payment method.
 - Eight orders were delivered successfully.
@@ -63,7 +72,9 @@ The workbook contains:
 - Pending and cancelled orders require attention.
 
 ## 👨‍💻 Author
+
 Chandu
 
 ## 📝 Note
+
 This project uses simulated sample data for educational and internship purposes. It does not represent actual company transactions.
